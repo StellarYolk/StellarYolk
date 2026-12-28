@@ -18,20 +18,20 @@ Third-year CSE student at **IIT Bhilai**, building agents and computer vision sy
   <img src="assets/errap.svg" width="100%" alt="The direct train from Bhopal to Bengaluru is cancelled, so ERRAP routes the passenger through Nagpur by bus and train.">
 </a>
 
+<br>
+
 A train is cancelled and the exam won't wait. ERRAP is an agent that finds another way there, checks the plan, lines up a backup and watches the journey. **The LLM decides what to find out. Code decides what's best.**
 
 Built by a team of three at SARCathon, organised by IIT Bombay with teams from all 23 IITs. I was in charge of the backend AI components. [See how it works](https://parth-bhosale-portfolio.vercel.app/#hackathon)
 
 ## Things I've built
 
-| Project | What it does | Status |
-|:--|:--|:--|
-| **Microbot detection and navigation** | Finds and guides a microscopic robot in real time, using YOLOv8, a lighter intensity-based tracker and an adaptive search window | Patent pending, papers under review |
-| **[Email Classifier](https://github.com/StellarYolk/Email-Classifier)** | Sorts unread Gmail with a small LLM running on your own machine, and asks you when it isn't sure | v1.0 |
-| **[Care-doc](https://github.com/StellarYolk/Care-doc)** | Pulls deadlines out of care documents, cites the source and flags anything uncertain. Runs locally | Working prototype |
-| **[Auto-Turret](https://github.com/StellarYolk/Auto-Turret)** | Killjoy's turret, but real: describe a target in plain words and it finds, tracks and points a low-power laser at it. With the DSAI Club | In testing |
-| **[PrimeConSemLayer](https://github.com/StellarYolk/PrimeConSemLayer)** | Answers business questions in plain English over SAP-style data, with process mining and 19 KPI dashboards | Deployed |
-| **[Mangonel](https://github.com/StellarYolk/Mangonel)** | Resume analysis and mock interviews aimed at your weak spots. I lead a team of five | In progress |
+- **Microbot detection and navigation** (patent pending, papers under review)<br>Finds and guides a microscopic robot in real time, using YOLOv8, a lighter intensity-based tracker and an adaptive search window
+- **[Email Classifier](https://github.com/StellarYolk/Email-Classifier)** (v1.0)<br>Sorts unread Gmail with a small LLM running on your own machine, and asks you when it isn't sure
+- **[Care-doc](https://github.com/StellarYolk/Care-doc)** (working prototype)<br>Pulls deadlines out of care documents, cites the source and flags anything uncertain. Runs locally
+- **[Auto-Turret](https://github.com/StellarYolk/Auto-Turret)** (in testing)<br>Killjoy's turret, but real: describe a target in plain words and it finds, tracks and points a low-power laser at it. With the DSAI Club
+- **[PrimeConSemLayer](https://github.com/StellarYolk/PrimeConSemLayer)** (deployed)<br>Answers business questions in plain English over SAP-style data, with process mining and 19 KPI dashboards
+- **[Mangonel](https://github.com/StellarYolk/Mangonel)** (in progress)<br>Resume analysis and mock interviews aimed at your weak spots. I lead a team of five
 
 <details>
 <summary><b>More projects and research</b></summary>
@@ -51,11 +51,9 @@ Shipped four AI features: an interview system, a resume analyser, a mentor-match
 
 ## Tools I use
 
-| | |
-|:--|:--|
-| **AI and ML** | PyTorch, scikit-learn, OpenCV, YOLOv8, Hugging Face, Ollama |
-| **Agents** | LangGraph, LangChain, LangSmith, Pydantic |
-| **Backend and data** | Python, FastAPI, Node.js, Express, PostgreSQL, MySQL, MongoDB |
-| **Also** | C, C++, JavaScript, React, Docker, Linux, Git |
+- **AI and ML:** PyTorch, scikit-learn, OpenCV, YOLOv8, Hugging Face, Ollama
+- **Agents:** LangGraph, LangChain, LangSmith, Pydantic
+- **Backend and data:** Python, FastAPI, Node.js, Express, PostgreSQL, MySQL, MongoDB
+- **Also:** C, C++, JavaScript, React, Docker, Linux, Git
 
 **Learning next:** vector databases and MCP
