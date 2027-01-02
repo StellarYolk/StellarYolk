@@ -31,7 +31,7 @@ Built by a team of three at SARCathon, organised by IIT Bombay with teams from a
 | **Microbot detection and navigation** | Finds and guides a microscopic robot in real time, using YOLOv8, a lighter intensity-based tracker and an adaptive search window | Patent pending, papers under review |
 | **[Email Classifier](https://github.com/StellarYolk/Email-Classifier)** | Sorts unread Gmail with a small LLM running on your own machine, and asks you when it isn't sure | v1.0 |
 | **[Care-doc](https://github.com/StellarYolk/Care-doc)** | Pulls deadlines out of care documents, cites the source and flags anything uncertain. Runs locally | Working prototype |
-| **[Auto-Turret](https://github.com/StellarYolk/Auto-Turret)** | Killjoy's turret, but real: describe a target in plain words and it finds, tracks and points a low-power laser at it. With the DSAI Club | In testing |
+| **[Auto-Turret](https://github.com/StellarYolk/Auto-Turret)** | Killjoy's turret, but real: describe a target in plain words and it finds, tracks and points a low-power laser at it. With the DSAI Club | v1.0 |
 | **[PrimeConSemLayer](https://github.com/StellarYolk/PrimeConSemLayer)** | Answers business questions in plain English over SAP-style data, with process mining and 19 KPI dashboards | Deployed |
 | **[Mangonel](https://github.com/StellarYolk/Mangonel)** | Resume analysis and mock interviews aimed at your weak spots. I lead a team of five | In progress |
 
